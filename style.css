@@ -1,0 +1,35 @@
+body 
+{
+ font-family: Arial, sans-serif;
+ }
+
+.home-bg 
+{ 
+	background: linear-gradient(to right, #ff9a9e, #fad0c4); 
+}
+.products-bg 
+{
+ background: #e0f7fa; font-family: 'Courier New';
+ }
+.about-bg 
+{
+ background: #f3e5f5; 
+ font-family: Georgia; 
+}
+.contact-bg 
+{
+ background: #e8f5e9;
+  font-family: Verdana; 
+}
+
+h1, h2 
+{
+ text-align: center; 
+}
+
+.card 
+{ 
+	box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
